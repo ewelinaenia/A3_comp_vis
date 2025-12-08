@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda environment / virtualenv
+.env
+.venv
+env/
+venv/
+conda-meta/
+
+# Large data files
+data/
+*.zip
+*.tar.gz
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# PyCharm project files
+.idea/
+
+# Logs
+*.log
